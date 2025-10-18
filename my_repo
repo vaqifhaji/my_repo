@@ -1,0 +1,8 @@
+def en_uzun_polindrom(words):
+    longest = 0
+    for word in words:
+        if word == word[::-1]:
+            longest = max(longest, len(word))
+    return longest
+Is = ["salam", "alma", "armud", "nar", "ses", "necesen", "jet"]
+print("Length of the longest palindrome word:", en_uzun_polindrom(Is))
